@@ -10,8 +10,6 @@ import Footer from '../Footer/Footer'
 
 function App() {
   return (
-
-    
     <React.Fragment>
 
       {/* Usamos el componente de navegación */}
@@ -38,7 +36,6 @@ function App() {
       {/* Usamos el componente Footer */}
       <Footer />
     </React.Fragment>
-
   );
 }
 

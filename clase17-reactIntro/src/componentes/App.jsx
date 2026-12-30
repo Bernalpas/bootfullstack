@@ -1,14 +1,24 @@
 import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import './App.css'
+import heroImg from '../assets/hero.png'
+import reactLogo from '../assets/react.svg'
+import viteLogo from '../assets/vite.svg'
+import '../css/App.css'
+import Navegacion from './Navegacion.jsx'
+import Footer from './Footer.jsx'
+
+
 
 function App() {
   const [count, setCount] = useState(0)
 
+  const nombre = "Berni"
+  const apellido = "Perez"
+
   return (
     <>
+
+      <Navegacion nombre = {nombre} apellido = {apellido} />
+
       <section id="center">
         <div className="hero">
           <img src={heroImg} className="base" width="170" height="179" alt="" />
@@ -115,6 +125,8 @@ function App() {
 
       <div className="ticks"></div>
       <section id="spacer"></section>
+
+      <Footer mes={"Diciembre"} anio={2026} />
     </>
   )
 }

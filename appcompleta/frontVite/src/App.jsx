@@ -6,6 +6,7 @@ import Footer from './componentes/Footer.jsx'
 import Titulo from './componentes/Titulo.jsx'
 import Estados from './componentes/Estados.jsx'
 import Personajes from './componentes/Personajes.jsx'
+import AxiosPersonajes from './componentes/AxiosPersonajes.jsx'
 
 function App() {
   
@@ -20,6 +21,7 @@ function App() {
       <Estados />
 
       <Personajes />
+      <AxiosPersonajes />
 
 
       <Footer />
